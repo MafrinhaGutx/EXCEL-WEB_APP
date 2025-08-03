@@ -227,7 +227,7 @@ Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalh
 
 - **Documentação Técnica**: [DOCUMENTACAO_TECNICA.md](DOCUMENTACAO_TECNICA.md)
 - **Issues**: Abra uma issue no GitHub
-- **Email**: seu-email@exemplo.com
+- **Email**: contato.gustavomafra@gmail.com
 
 ## 🎉 Agradecimentos
 
@@ -237,5 +237,6 @@ Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalh
 - [DataTables](https://datatables.net/) - Tabelas interativas
 
 ---
+
 
 **Excel Web App** - Transformando planilhas Excel em aplicações web modernas! 🚀 
