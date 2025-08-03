@@ -1,0 +1,91 @@
+📊 EXCEL WEB APP - GUIA RÁPIDO DE USO
+=====================================
+
+🚀 COMO INICIAR
+---------------
+1. Abra o terminal/prompt de comando
+2. Navegue até a pasta do projeto
+3. Execute: python app.py
+4. Abra o navegador em: http://localhost:5000
+
+📤 FAZENDO UPLOAD
+-----------------
+• Arraste e solte sua planilha Excel na área azul
+• Ou clique em "Selecionar Arquivo" para escolher
+• Formatos aceitos: .xlsx e .xls (máximo 16MB)
+• Aguarde o processamento automático
+
+👁️ VISUALIZANDO DADOS
+---------------------
+• Navegue entre as abas usando os botões coloridos
+• Use a barra de busca para encontrar informações
+• Visualize estatísticas do arquivo (tamanho, abas, etc.)
+• A tabela é interativa com paginação automática
+
+✏️ EDITANDO DADOS
+-----------------
+• Clique em "Editar" para modificar a planilha
+• Clique em qualquer célula para editar
+• As alterações ficam destacadas em amarelo
+• Use Ctrl+S para salvar ou Esc para desfazer
+• Clique em "Salvar Alterações" para confirmar
+
+🔍 BUSCANDO INFORMAÇÕES
+----------------------
+• Digite na barra de busca na página de visualização
+• A busca funciona em todas as colunas
+• Resultados aparecem instantaneamente
+• Clique em "Limpar" para remover filtros
+
+📥 FAZENDO DOWNLOAD
+-------------------
+• Clique em "Download" para baixar o arquivo
+• O arquivo mantém o formato original (.xlsx/.xls)
+• Todas as alterações são preservadas
+
+⚡ ATALHOS DE TECCLADO
+---------------------
+• Ctrl+S: Salvar alterações
+• Esc: Desfazer alterações
+• Enter: Próxima célula
+• Tab: Próxima coluna
+
+🔧 FUNCIONALIDADES AVANÇADAS
+---------------------------
+• Suporte a múltiplas abas
+• Validação automática de dados
+• Interface responsiva (mobile/desktop)
+• Limpeza automática de arquivos temporários
+• Tratamento de erros robusto
+
+❓ SOLUÇÃO DE PROBLEMAS
+----------------------
+• Arquivo muito grande: Comprima a planilha
+• Erro de formato: Use apenas .xlsx ou .xls
+• Página não carrega: Verifique se o servidor está rodando
+• Erro de módulo: Execute "pip install -r requirements.txt"
+
+🔒 SEGURANÇA
+------------
+• Apenas arquivos Excel são aceitos
+• Nomes de arquivo são sanitizados
+• Arquivos temporários são removidos automaticamente
+• Sessão é limpa ao sair
+
+📞 SUPORTE
+----------
+• Documentação completa: README.md
+• Documentação técnica: DOCUMENTACAO_TECNICA.md
+• Para problemas: Abra uma issue no GitHub
+
+🎉 DICAS DE USO
+---------------
+• Use a busca para encontrar dados rapidamente
+• Navegue entre abas para ver diferentes partes da planilha
+• As alterações são salvas automaticamente
+• O sistema funciona melhor com arquivos menores que 16MB
+• Use Ctrl+S para salvar rapidamente durante a edição
+
+---
+Desenvolvido com ❤️ usando Flask, Bootstrap e Python
+Versão: 1.0 | Última atualização: 2024 
